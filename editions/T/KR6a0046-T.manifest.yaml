@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6a0046/T/v1
+canonical_location: https://kanripo.org/bkk/KR6a0046/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 阿那律八念經
+  identifiers:
+    krp: KR6a0046
+    cbeta: T01n0046
+    cbeta_old_id: T01n0046
+    authorityid: CA0000042
+    json_key: T0046
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0046.xml
+    old_id: T01n0046
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0046_000-T.yaml, hash: 'sha256:e5b1a4a34d6cf5913df817a04513b306cf0ffc1f35b9769e216931e1f2649b9e'}
+  - {seq: 1, filename: KR6a0046_001-T.yaml, hash: 'sha256:f93ae3f7ac7bd60510be9edae2b32d2fd2bba5ee7fe2c6a25c4438ef2bea308f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6a0046_000-T.markers.yaml, hash: 'sha256:8808407e24bf10c48253e4c12ec628a7261a96191c6e940461e980cc5cadd634'}
+  - {seq: 1, role: markers, filename: assets/KR6a0046_001-T.markers.yaml, hash: 'sha256:e9c05cd2a48f727bf9dd53a4f442824ea6a38c1550cdaac4c17fc5e9960600eb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0046_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1610
+  label: 佛說阿那律八念經
+  type: juan
+  level: 1
+hash: sha256:b12546f49184bacd03186b239aef39241a0c0edebcb46b9e041e419046bd6673

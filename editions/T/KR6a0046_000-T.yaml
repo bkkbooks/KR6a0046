@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0046/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 阿那律八念經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0046.xml
+    old_id: T01n0046
+hash: sha256:e5b1a4a34d6cf5913df817a04513b306cf0ffc1f35b9769e216931e1f2649b9e
