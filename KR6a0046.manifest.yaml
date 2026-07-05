@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0046_000.yaml, hash: 'sha256:e5b1a4a34d6cf5913df817a04513b306cf0ffc1f35b9769e216931e1f2649b9e'}
-  - {seq: 1, filename: KR6a0046_001.yaml, hash: 'sha256:81c4dadb01c49d0c79eaf5c82204c475f08f3694cc4525d71bb00fd03842a3ed'}
+  - {seq: 1, filename: KR6a0046_001.yaml, hash: 'sha256:f93ae3f7ac7bd60510be9edae2b32d2fd2bba5ee7fe2c6a25c4438ef2bea308f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6a0046_001.markers.yaml, hash: 'sha256:b0f80294184e422173a9be5b4cfc6bd3a55d61808c8439ba211f030e007ff7c6'}
+  - {seq: 0, role: markers, filename: assets/KR6a0046_000.markers.yaml, hash: 'sha256:06bab1749e9fd7b676345d143f2dafb674a19fcd37efdd8cb675579140395bb0'}
+  - {seq: 1, role: markers, filename: assets/KR6a0046_001.markers.yaml, hash: 'sha256:956aa67c13087e78d85884a47aa32a83c7129a2f1298c79c8d215322df155af7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說阿那律八念經
   type: juan
   level: 1
-hash: sha256:e8eef73d14e2a12d93179a03edc0771969350cb47081162065ee09c2746b0c9e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:398577a74bcb5f5d555abf7267c91ba6db46f031e5f4c9f3eced727fc471e3ac
