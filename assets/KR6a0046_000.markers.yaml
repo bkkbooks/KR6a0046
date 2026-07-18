@@ -36,6 +36,7 @@ markers:
   - {type: punctuation, offset: 0, content: ']', id: KR6a0046_T_000-bkkpn29}
   - {type: line-break, offset: 0, content: '', id: KR6a0046_T_000-0835c12, ed: T, 'n': 0835c12}
   - {type: variant, offset: 0, length: 0, content: 42T02n0125《增一阿含》第 41 品並無第 6 經，而第 42 品第 6 經的內容的確與 T01n0046 相關。, 大: '41'}
+  - {type: voice, offset: 0, length: 0, name: note, id: n1}
   body: []
   back: []
-hash: sha256:06bab1749e9fd7b676345d143f2dafb674a19fcd37efdd8cb675579140395bb0
+hash: sha256:5617f4544e2c4840e72bd5d0c95bc392ff2e955f8d7335826c13ec446ba79ffb
